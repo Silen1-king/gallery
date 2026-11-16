@@ -97,5 +97,38 @@ window.WORKS = [
     "width": 836,
     "height": 2000,
     "canvas": "1079 × 2580 px"
+  },
+  {
+    "id": "meow",
+    "title": "喵",
+    "title_en": "Meow",
+    "date": "2026-11-16",
+    "image": "works/meow/meow.webp",
+    "thumb": "works/meow/meow-thumb.webp",
+    "width": 1128,
+    "height": 1128,
+    "canvas": "1128 × 1128 px"
+  },
+  {
+    "id": "kitten",
+    "title": "小猫",
+    "title_en": "Kitten",
+    "date": "2026-11-16",
+    "image": "works/kitten/kitten.webp",
+    "thumb": "works/kitten/kitten-thumb.webp",
+    "width": 2000,
+    "height": 2000,
+    "canvas": "2048 × 2048 px"
+  },
+  {
+    "id": "nailong",
+    "title": "奶龙",
+    "title_en": "Nailong",
+    "date": "2026-11-16",
+    "image": "works/nailong/nailong.webp",
+    "thumb": "works/nailong/nailong-thumb.webp",
+    "width": 2000,
+    "height": 2000,
+    "canvas": "2048 × 2048 px"
   }
 ];
