@@ -130,5 +130,16 @@ window.WORKS = [
     "width": 2000,
     "height": 2000,
     "canvas": "2048 × 2048 px"
+  },
+  {
+    "id": "towering-tree",
+    "title": "苍天大树",
+    "title_en": "Towering Tree",
+    "date": "2026-12-01",
+    "image": "works/towering-tree/towering-tree.webp",
+    "thumb": "works/towering-tree/towering-tree-thumb.webp",
+    "width": 1080,
+    "height": 818,
+    "canvas": "1080 × 818 px"
   }
 ];
